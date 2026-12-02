@@ -22,6 +22,9 @@ class Application
   private :
     Distributeur monDistributeur;
     Capteur_tactile tactile;
+    Led lum;
+    Servomoteur servo;
+    EcranLCD Ecran;
   public :
     /**
      * @fn Application();

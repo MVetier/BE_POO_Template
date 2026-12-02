@@ -6,7 +6,7 @@
 #include "Application.h"
 
 
-Application::Application() : monDistributeur("Okiro","energyDeville3")
+Application::Application() : monDistributeur("Okiro","energyDeville3"), tactile(D5), lum(D6), servo(D7), Ecran(D1)
 {
   // Code
   ; 
@@ -25,7 +25,10 @@ void Application::init(void)
     ;
     //.print();
     Serial.begin(115200);
-    
+    tactile.init();
+    lum.init();
+    servo.init();
+    Ecran.init();
     monDistributeur.initialiserWifi ();
     monDistributeur.ajouter_Creneau(15,45);
     monDistributeur.ajouter_Creneau(60,90);
@@ -38,6 +41,15 @@ void Application::run(void)
     ;
     
     monDistributeur.gererClientWeb();
+    if (tactile.estActif()){
+      monDistributeur.demanderRepasTactile(millis() / 1000);
+      if (monDistributeur.getOrdreDistribution()){
+        lum.activer();
+        L
+      }
+
+
+    }
     
 }
 
