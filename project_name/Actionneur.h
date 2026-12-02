@@ -9,7 +9,7 @@ public:
     Actionneur(uint8_t p, const std::string& n);
     virtual ~Actionneur() = default;
 
-    void init() override;
+    
     virtual void activer() = 0;
     virtual void desactiver();
 };
