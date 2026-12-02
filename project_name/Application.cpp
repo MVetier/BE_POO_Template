@@ -25,6 +25,7 @@ void Application::init(void)
     ;
     //.print();
     Serial.begin(115200);
+    
     monDistributeur.initialiserWifi ();
     monDistributeur.ajouter_Creneau(15,45);
     monDistributeur.ajouter_Creneau(60,90);
@@ -37,5 +38,6 @@ void Application::run(void)
     ;
     
     monDistributeur.gererClientWeb();
+    
 }
 

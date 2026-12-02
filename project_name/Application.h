@@ -8,15 +8,20 @@
 #include "Distributeur.h"
 #include "Creneau_repas.h"
 #include "Exception_Distrib.h"
+#include "Buzzer.h"
+#include "Capteur_Tactile.h"
+#include "EcranLCD.h"
+#include "Led.h"
+#include "Servomoteur.h"
 /**
   * @class Application
   * @brief Classe Application 
 */    
 class Application
 {
-  private : 
+  private :
     Distributeur monDistributeur;
-
+    Capteur_tactile tactile;
   public :
     /**
      * @fn Application();
@@ -37,6 +42,7 @@ class Application
      * @fn void run(void)
      * @brief Fonction de lancement de l'application
     */
+   
     void run(void);
 };
 #endif
