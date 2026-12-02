@@ -45,7 +45,8 @@ void Application::run(void)
       monDistributeur.demanderRepasTactile(millis() / 1000);
       if (monDistributeur.getOrdreDistribution()){
         lum.activer();
-        L
+        Ecran.activer();
+        Ecran.afficher("Repas Tactile servie à",String(millis() / 1000));
       }
 
 
