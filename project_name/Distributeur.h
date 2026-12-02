@@ -30,7 +30,7 @@ public:
     Distributeur(const char *ssid, const char *password); // Constructeur pour initialiser le distributeur avec les informations WiFi
 
     // Initialisation Wi-Fi et serveur web
-    void initialiserWiFi(); // à appeler dans le setup() du .ino
+    void initialiserWifi(); // à appeler dans le setup() du .ino
     void gererClientWeb();  // À appeler dans le loop() du .ino
 
     // Gestion du planning horaire

@@ -3,7 +3,7 @@
 
 Distributeur::Distributeur(const char *ssid, const char *password) : ssid(ssid), password(password), ordreDistrib(false), server(80) ,nbRepas_Servis(0) {}
 
-void Distributeur::initialiserWiFi()
+void Distributeur::initialiserWifi()
 {
     WiFi.begin(ssid.c_str(), password.c_str());
     Serial.print("Connexion au Wi-Fi");

@@ -7,7 +7,7 @@
 // Classe mère pour toutes les erreurs du distributeur (à voir si on rajoute d'autre fonctionnalité donc d'autre potentiel erreur)
 class Exception_Distrib : public std::exception
 {
-protected:
+private:
     std::string message;
 
 public:

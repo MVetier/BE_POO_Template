@@ -12,6 +12,9 @@
 */    
 class Application
 {
+  private : 
+     Distributeur monDistributeur;
+
   public :
     /**
      * @fn Application();
