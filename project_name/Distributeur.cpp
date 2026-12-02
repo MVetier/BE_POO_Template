@@ -106,7 +106,7 @@ void Distributeur::demanderRepasTactile(unsigned int tempsActuel)
             return;
         }
     }
-    throw horsCreneau();
+    // throw horsCreneau();
 }
 
 void Distributeur::repasWifi(unsigned int tempsActuel)
