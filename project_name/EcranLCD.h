@@ -10,7 +10,7 @@ private:
     rgb_lcd lcd;
 
 public:
-    EcranLCD();
+    EcranLCD(uint8_t p);
     void init() override;
     void activer() override;
     void desactiver() override;

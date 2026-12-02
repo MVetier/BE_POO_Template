@@ -1,6 +1,6 @@
 #include "EcranLCD.h"
 
-EcranLCD::EcranLCD() : Actionneur(0, "LCD RGB") {}
+EcranLCD::EcranLCD(uint8_t p) : Actionneur(p, "LCD RGB") {}
 
 void EcranLCD::init() {
     lcd.begin(16, 2);
