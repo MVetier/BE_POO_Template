@@ -6,7 +6,7 @@
 #include "Application.h"
 
 
-Application::Application() : monDistributeur("Okiro","energyDeville3'")
+Application::Application() : monDistributeur("Okiro","energyDeville3")
 {
   // Code
   ; 
@@ -24,6 +24,7 @@ void Application::init(void)
   // Code
     ;
     //.print();
+    Serial.begin(115200);
     monDistributeur.initialiserWifi ();
     monDistributeur.ajouter_Creneau(15,45);
     monDistributeur.ajouter_Creneau(60,90);
@@ -34,7 +35,7 @@ void Application::run(void)
 {
   // Code
     ;
-    Serial.begin(115200);
+    
     monDistributeur.gererClientWeb();
 }
 
