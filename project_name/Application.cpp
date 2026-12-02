@@ -4,11 +4,9 @@
  * @brief Fichier source de l'application
  *********************************************************************/
 #include "Application.h"
-#include "Distributeur.h"
-#include "Creneau_repas.h"
-#include "Exception_Distrib.h"
 
-Application::Application() : monDistributeur('Okiro','energyDeville3')
+
+Application::Application() : monDistributeur("Okiro","energyDeville3'")
 {
   // Code
   ; 

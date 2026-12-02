@@ -5,7 +5,9 @@
  *********************************************************************/
 #ifndef APPLICATION_H_
 #define APPLICATION_H_
-
+#include "Distributeur.h"
+#include "Creneau_repas.h"
+#include "Exception_Distrib.h"
 /**
   * @class Application
   * @brief Classe Application 
@@ -13,7 +15,7 @@
 class Application
 {
   private : 
-     Distributeur monDistributeur;
+    Distributeur monDistributeur;
 
   public :
     /**
