@@ -3,7 +3,7 @@
 
 #include "Actionneur.h"
 
-// LED : s'allume quand les croquettes sont servies
+
 class Led : public Actionneur {
 private:
     bool allumee;

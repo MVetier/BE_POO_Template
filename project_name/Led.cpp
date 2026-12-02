@@ -1,6 +1,8 @@
 #include "Led.h"
 
-Led::Led(uint8_t p) : Actionneur(p, "Led"), allumee(false) {}
+Led::Led(uint8_t p) : Actionneur(p, "Led") {
+    allumee = false;
+}
 
 void Led::init() {
     pinMode(pin, OUTPUT);
